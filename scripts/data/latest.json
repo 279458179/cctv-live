@@ -74,60 +74,18 @@
    "score": 60
   },
   {
-   "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv1hd.m3u8?auth=test20251009",
-   "attrs": "#EXTINF:-1 tvg-id=\"CCTV-1\" tvg-name=\"CCTV-1\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-1.png\" group-title=\"📺央视频道\",CCTV-1",
-   "src": "Guovin/iptv-api - v4",
-   "hint": "ipv4",
-   "w": 1280,
-   "h": 720,
-   "codec": "h264",
-   "ms": 1273,
-   "err_rate": 0.0,
-   "fdiff": 1.8,
-   "geo": "overseas",
-   "score": 57.845
-  },
-  {
    "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv1hd",
    "attrs": "#EXTINF:-1 tvg-id=\"CCTV-1\" tvg-name=\"CCTV-1\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-1.png\" group-title=\"📺央视频道\",CCTV-1",
    "src": "Guovin/iptv-api - v4",
    "hint": "ipv4",
-   "w": 1280,
-   "h": 720,
+   "w": 1920,
+   "h": 1080,
    "codec": "h264",
-   "ms": 2175,
+   "ms": 975,
    "err_rate": 0.0,
-   "fdiff": 3.61,
+   "fdiff": 8.1,
    "geo": "overseas",
-   "score": 57.764999999999986
-  },
-  {
-   "url": "http://198.204.228.26/live/cctv1hd.m3u8",
-   "attrs": "#EXTINF:-1 tvg-id=\"CCTV-1\" tvg-name=\"CCTV-1\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-1.png\" group-title=\"📺央视频道\",CCTV-1",
-   "src": "Guovin/iptv-api - v4",
-   "hint": "ipv4",
-   "w": 1280,
-   "h": 720,
-   "codec": "h264",
-   "ms": 1120,
-   "err_rate": 0.0,
-   "fdiff": 1.8,
-   "geo": "overseas",
-   "score": 57.06999999999999
-  },
-  {
-   "url": "http://204.12.221.218:8181/3m1080p/cctv1.m3u8",
-   "attrs": "#EXTINF:-1 tvg-id=\"CCTV-1\" tvg-name=\"CCTV-1\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-1.png\" group-title=\"📺央视频道\",CCTV-1",
-   "src": "Guovin/iptv-api - v4",
-   "hint": "ipv4",
-   "w": 1280,
-   "h": 720,
-   "codec": "h264",
-   "ms": 1162,
-   "err_rate": 0.0,
-   "fdiff": 1.8,
-   "geo": "overseas",
-   "score": 55.72
+   "score": 77.055
   },
   {
    "url": "http://74.91.26.218:82/live/cctv1hd.m3u8",
@@ -137,11 +95,53 @@
    "w": 1280,
    "h": 720,
    "codec": "h264",
-   "ms": 1421,
+   "ms": 895,
    "err_rate": 0.0,
-   "fdiff": 0.36,
+   "fdiff": 2.68,
    "geo": "overseas",
-   "score": 53.33500000000001
+   "score": 57.565
+  },
+  {
+   "url": "http://204.12.221.218:8181/3m1080p/cctv1.m3u8",
+   "attrs": "#EXTINF:-1 tvg-id=\"CCTV-1\" tvg-name=\"CCTV-1\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-1.png\" group-title=\"📺央视频道\",CCTV-1",
+   "src": "Guovin/iptv-api - v4",
+   "hint": "ipv4",
+   "w": 1280,
+   "h": 720,
+   "codec": "h264",
+   "ms": 903,
+   "err_rate": 0.0,
+   "fdiff": 2.68,
+   "geo": "overseas",
+   "score": 57.53
+  },
+  {
+   "url": "http://198.204.228.26/live/cctv1hd.m3u8",
+   "attrs": "#EXTINF:-1 tvg-id=\"CCTV-1\" tvg-name=\"CCTV-1\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-1.png\" group-title=\"📺央视频道\",CCTV-1",
+   "src": "Guovin/iptv-api - v4",
+   "hint": "ipv4",
+   "w": 1280,
+   "h": 720,
+   "codec": "h264",
+   "ms": 849,
+   "err_rate": 0.0,
+   "fdiff": 2.68,
+   "geo": "overseas",
+   "score": 57.095
+  },
+  {
+   "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv1hd.m3u8?auth=test20251009",
+   "attrs": "#EXTINF:-1 tvg-id=\"CCTV-1\" tvg-name=\"CCTV-1\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-1.png\" group-title=\"📺央视频道\",CCTV-1",
+   "src": "Guovin/iptv-api - v4",
+   "hint": "ipv4",
+   "w": 1280,
+   "h": 720,
+   "codec": "h264",
+   "ms": 866,
+   "err_rate": 0.0,
+   "fdiff": 2.68,
+   "geo": "overseas",
+   "score": 57.095
   }
  ],
  "CCTV13": [
@@ -206,6 +206,20 @@
    "score": 900
   },
   {
+   "url": "http://120.76.248.139/live/bfgd/4200000067.m3u8",
+   "attrs": "#EXTINF:-1 tvg-id=\"CCTV-13\" tvg-name=\"CCTV-13\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-13.png\" group-title=\"📺央视频道\",CCTV-13",
+   "src": "Guovin/iptv-api - v4",
+   "hint": "ipv4",
+   "w": 1920,
+   "h": 1080,
+   "codec": "h264",
+   "ms": 2808,
+   "err_rate": 0.0,
+   "fdiff": 0.63,
+   "geo": "cn",
+   "score": 635.6800000000001
+  },
+  {
    "url": "http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226316/1.m3u8?",
    "attrs": "#EXTINF:-1 tvg-name=\"CCTV13\" tvg-logo=\"https://live.fanmingming.cn/tv/CCTV13.png\" group-title=\"央视频道\",CCTV-13新闻",
    "src": "fanmingming/live - ipv6",
@@ -219,18 +233,18 @@
    "score": 60
   },
   {
-   "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv13hd.m3u8?auth=test20251009",
+   "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv13hd",
    "attrs": "#EXTINF:-1 tvg-id=\"CCTV-13\" tvg-name=\"CCTV-13\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-13.png\" group-title=\"📺央视频道\",CCTV-13",
    "src": "Guovin/iptv-api - v4",
    "hint": "ipv4",
-   "w": 1280,
-   "h": 720,
+   "w": 1920,
+   "h": 1080,
    "codec": "h264",
-   "ms": 454,
+   "ms": 667,
    "err_rate": 0.0,
-   "fdiff": 0.25,
+   "fdiff": 0.17,
    "geo": "overseas",
-   "score": 58.004999999999995
+   "score": 77.11000000000001
   },
   {
    "url": "http://74.91.26.218:82/live/cctv13hd.m3u8",
@@ -240,25 +254,25 @@
    "w": 1280,
    "h": 720,
    "codec": "h264",
-   "ms": 1369,
+   "ms": 481,
    "err_rate": 0.0,
-   "fdiff": 0.29,
+   "fdiff": 0.22,
    "geo": "overseas",
-   "score": 53.55500000000001
+   "score": 57.91499999999999
   },
   {
-   "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv13hd",
+   "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv13hd.m3u8?auth=test20251009",
    "attrs": "#EXTINF:-1 tvg-id=\"CCTV-13\" tvg-name=\"CCTV-13\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-13.png\" group-title=\"📺央视频道\",CCTV-13",
    "src": "Guovin/iptv-api - v4",
    "hint": "ipv4",
    "w": 1280,
    "h": 720,
    "codec": "h264",
-   "ms": 1468,
+   "ms": 439,
    "err_rate": 0.0,
-   "fdiff": 0.29,
+   "fdiff": 0.18,
    "geo": "overseas",
-   "score": 53.05000000000001
+   "score": 57.75999999999999
   }
  ],
  "CCTV2": [
@@ -289,18 +303,32 @@
    "score": 60
   },
   {
-   "url": "http://107.150.60.122/live/cctv2hd.m3u8",
+   "url": "http://192.151.150.154/live/cctv2hd.m3u8",
    "attrs": "#EXTINF:-1 tvg-id=\"CCTV-2\" tvg-name=\"CCTV-2\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-2.png\" group-title=\"📺央视频道\",CCTV-2",
    "src": "Guovin/iptv-api - v4",
    "hint": "ipv4",
    "w": 1920,
    "h": 1080,
    "codec": "h264",
-   "ms": 933,
+   "ms": 794,
    "err_rate": 0.0,
-   "fdiff": 1.18,
+   "fdiff": 0.68,
    "geo": "overseas",
-   "score": 77.935
+   "score": 77.57499999999999
+  },
+  {
+   "url": "http://107.150.60.122/live/cctv2hd.m3u8",
+   "attrs": "#EXTINF:-1 tvg-id=\"CCTV-2\" tvg-name=\"CCTV-2\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-2.png\" group-title=\"📺央视频道\",CCTV-2",
+   "src": "Guovin/iptv-api - v4",
+   "hint": "ipv4",
+   "w": 1280,
+   "h": 720,
+   "codec": "h264",
+   "ms": 625,
+   "err_rate": 0.0,
+   "fdiff": 1.86,
+   "geo": "overseas",
+   "score": 57.764999999999986
   },
   {
    "url": "http://204.12.221.218:8181/3m1080p/cctv2.m3u8",
@@ -310,25 +338,11 @@
    "w": 1280,
    "h": 720,
    "codec": "h264",
-   "ms": 729,
+   "ms": 591,
    "err_rate": 0.0,
-   "fdiff": 0.43,
+   "fdiff": 1.86,
    "geo": "overseas",
-   "score": 57.99000000000001
-  },
-  {
-   "url": "http://192.151.150.154/live/cctv2hd.m3u8",
-   "attrs": "#EXTINF:-1 tvg-id=\"CCTV-2\" tvg-name=\"CCTV-2\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-2.png\" group-title=\"📺央视频道\",CCTV-2",
-   "src": "Guovin/iptv-api - v4",
-   "hint": "ipv4",
-   "w": 1280,
-   "h": 720,
-   "codec": "h264",
-   "ms": 848,
-   "err_rate": 0.0,
-   "fdiff": 0.43,
-   "geo": "overseas",
-   "score": 57.974999999999994
+   "score": 57.72999999999999
   },
   {
    "url": "http://198.204.228.26/live/cctv2hd.m3u8",
@@ -338,11 +352,11 @@
    "w": 1280,
    "h": 720,
    "codec": "h264",
-   "ms": 806,
+   "ms": 654,
    "err_rate": 0.0,
-   "fdiff": 0.43,
+   "fdiff": 1.86,
    "geo": "overseas",
-   "score": 57.94999999999999
+   "score": 57.72999999999999
   },
   {
    "url": "http://74.91.26.218:82/live/cctv2hd.m3u8",
@@ -352,11 +366,11 @@
    "w": 1280,
    "h": 720,
    "codec": "h264",
-   "ms": 1392,
+   "ms": 647,
    "err_rate": 0.0,
-   "fdiff": 5.76,
+   "fdiff": 1.86,
    "geo": "overseas",
-   "score": 53.375
+   "score": 57.59
   }
  ],
  "CCTV3": [
@@ -368,11 +382,11 @@
    "w": 1920,
    "h": 1080,
    "codec": "h264",
-   "ms": 15485,
+   "ms": 7138,
    "err_rate": 0.0,
-   "fdiff": 0.48,
+   "fdiff": 0.29,
    "geo": "cn",
-   "score": 645.4549999999999
+   "score": 643.575
   },
   {
    "url": "http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226471/1.m3u8?",
@@ -408,11 +422,11 @@
    "w": 1920,
    "h": 1080,
    "codec": "h264",
-   "ms": 531,
+   "ms": 606,
    "err_rate": 0.0,
-   "fdiff": 0.82,
+   "fdiff": 1.95,
    "geo": "overseas",
-   "score": 77.965
+   "score": 77.565
   },
   {
    "url": "http://69.30.245.50/live/cctv3.m3u8",
@@ -422,11 +436,25 @@
    "w": 1920,
    "h": 1080,
    "codec": "h264",
-   "ms": 636,
+   "ms": 615,
    "err_rate": 0.0,
-   "fdiff": 0.72,
+   "fdiff": 1.95,
    "geo": "overseas",
-   "score": 77.96000000000001
+   "score": 77.445
+  },
+  {
+   "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv3hd",
+   "attrs": "#EXTINF:-1 tvg-id=\"CCTV-3\" tvg-name=\"CCTV-3\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-3.png\" group-title=\"📺央视频道\",CCTV-3",
+   "src": "Guovin/iptv-api - v4",
+   "hint": "ipv4",
+   "w": 1920,
+   "h": 1080,
+   "codec": "h264",
+   "ms": 702,
+   "err_rate": 0.0,
+   "fdiff": 1.95,
+   "geo": "overseas",
+   "score": 77.06
   },
   {
    "url": "http://74.91.26.218:82/live/cctv3hd.m3u8",
@@ -436,42 +464,14 @@
    "w": 1280,
    "h": 720,
    "codec": "h264",
-   "ms": 1430,
+   "ms": 563,
    "err_rate": 0.0,
-   "fdiff": 3.61,
+   "fdiff": 1.12,
    "geo": "overseas",
-   "score": 53.19
-  },
-  {
-   "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv3hd",
-   "attrs": "#EXTINF:-1 tvg-id=\"CCTV-3\" tvg-name=\"CCTV-3\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-3.png\" group-title=\"📺央视频道\",CCTV-3",
-   "src": "Guovin/iptv-api - v4",
-   "hint": "ipv4",
-   "w": 1280,
-   "h": 720,
-   "codec": "h264",
-   "ms": 1440,
-   "err_rate": 0.0,
-   "fdiff": 5.76,
-   "geo": "overseas",
-   "score": 53.125
+   "score": 57.745000000000005
   }
  ],
  "CCTV4": [
-  {
-   "url": "https://live-play-hls.cctvnews.cctv.com/CCTVChannel/channel_cctv4_mbd.m3u8?auth_key=1794834000-1-b59134a2ead43d7f783f943c8f535e7bb80c5169575b2e8efcd5b3ddea21b41c-534ca2712be554a54896a1139ae3ebe0&yid=b59134a2ead43d7f783f943c8f535e7bb80c5169575b2e8efcd5b3ddea21b41c",
-   "attrs": "#EXTINF:-1 group-title=\"央视台\" tvg-id=\"CCTV-4\" tvg-logo=\"https://live.fanmingming.com/tv/CCTV4.png\",CCTV-4 中文国际",
-   "src": "hujingguang/ChinaIPTV",
-   "hint": "mixed",
-   "w": 1920,
-   "h": 1080,
-   "codec": "h264",
-   "ms": 934,
-   "err_rate": 0.0,
-   "fdiff": 0.74,
-   "geo": "cn",
-   "score": 658.225
-  },
   {
    "url": "http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226335/1.m3u8?",
    "attrs": "#EXTINF:-1 tvg-name=\"CCTV4\" tvg-logo=\"https://live.fanmingming.cn/tv/CCTV4.png\" group-title=\"央视频道\",CCTV-4中文国际",
@@ -499,18 +499,18 @@
    "score": 60
   },
   {
-   "url": "http://107.150.60.122/live/cctv4hd.m3u8",
+   "url": "http://38.75.136.137:98/gslb/dsdqpub/cctv4k.m3u8?auth=testpub",
    "attrs": "#EXTINF:-1 tvg-id=\"CCTV-4\" tvg-name=\"CCTV-4\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-4.png\" group-title=\"📺央视频道\",CCTV-4",
    "src": "Guovin/iptv-api - v4",
    "hint": "ipv4",
    "w": 1920,
    "h": 1080,
    "codec": "h264",
-   "ms": 597,
+   "ms": 665,
    "err_rate": 0.0,
-   "fdiff": 6.53,
+   "fdiff": 9.08,
    "geo": "overseas",
-   "score": 77.945
+   "score": 77.71000000000001
   },
   {
    "url": "http://173.208.212.130:8181/1080p/cctv4.m3u8",
@@ -520,11 +520,25 @@
    "w": 1920,
    "h": 1080,
    "codec": "h264",
-   "ms": 553,
+   "ms": 693,
    "err_rate": 0.0,
-   "fdiff": 6.53,
+   "fdiff": 0.35,
    "geo": "overseas",
-   "score": 77.50999999999999
+   "score": 77.52000000000001
+  },
+  {
+   "url": "http://107.150.60.122/live/cctv4hd.m3u8",
+   "attrs": "#EXTINF:-1 tvg-id=\"CCTV-4\" tvg-name=\"CCTV-4\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-4.png\" group-title=\"📺央视频道\",CCTV-4",
+   "src": "Guovin/iptv-api - v4",
+   "hint": "ipv4",
+   "w": 1280,
+   "h": 720,
+   "codec": "h264",
+   "ms": 579,
+   "err_rate": 0.0,
+   "fdiff": 7.63,
+   "geo": "overseas",
+   "score": 57.47
   },
   {
    "url": "http://74.91.26.218:82/live/cctv4hd.m3u8",
@@ -534,25 +548,11 @@
    "w": 1280,
    "h": 720,
    "codec": "h264",
-   "ms": 1386,
+   "ms": 604,
    "err_rate": 0.0,
-   "fdiff": 5.76,
+   "fdiff": 7.63,
    "geo": "overseas",
-   "score": 58.345
-  },
-  {
-   "url": "http://38.75.136.137:98/gslb/dsdqpub/cctv4k.m3u8?auth=testpub",
-   "attrs": "#EXTINF:-1 tvg-id=\"CCTV-4\" tvg-name=\"CCTV-4\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-4.png\" group-title=\"📺央视频道\",CCTV-4",
-   "src": "Guovin/iptv-api - v4",
-   "hint": "ipv4",
-   "w": 1280,
-   "h": 720,
-   "codec": "h264",
-   "ms": 1554,
-   "err_rate": 0.0,
-   "fdiff": 3.61,
-   "geo": "overseas",
-   "score": 53.19499999999999
+   "score": 56.275000000000006
   },
   {
    "url": "https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8",
@@ -562,11 +562,25 @@
    "w": 1280,
    "h": 720,
    "codec": "h264",
-   "ms": 1745,
+   "ms": 2190,
    "err_rate": 0.0,
-   "fdiff": 4.17,
+   "fdiff": 0.76,
    "geo": "overseas",
-   "score": 52.379999999999995
+   "score": 50.724999999999994
+  },
+  {
+   "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8",
+   "attrs": "#EXTINF:-1 tvg-id=\"CCTV4Europe.cn@SD\",CCTV-4 Europe",
+   "src": "iptv-org - cn",
+   "hint": "mixed",
+   "w": 1280,
+   "h": 720,
+   "codec": "h264",
+   "ms": 7172,
+   "err_rate": 0.0,
+   "fdiff": 1.34,
+   "geo": "overseas",
+   "score": 23.075000000000003
   }
  ],
  "CCTV5": [
@@ -601,14 +615,14 @@
    "attrs": "#EXTINF:-1 tvg-id=\"CCTV-5\" tvg-name=\"CCTV-5\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-5.png\" group-title=\"📺央视频道\",CCTV-5",
    "src": "Guovin/iptv-api - v4",
    "hint": "ipv4",
-   "w": 1920,
-   "h": 1080,
+   "w": 1280,
+   "h": 720,
    "codec": "h264",
-   "ms": 518,
+   "ms": 450,
    "err_rate": 0.0,
-   "fdiff": 6.52,
+   "fdiff": 0.29,
    "geo": "overseas",
-   "score": 77.91499999999999
+   "score": 57.94999999999999
   },
   {
    "url": "http://38.75.136.137:98/gslb/dsdqpub/cctv5p.m3u8?auth=testpub",
@@ -618,28 +632,14 @@
    "w": 1280,
    "h": 720,
    "codec": "h264",
-   "ms": 1466,
+   "ms": 597,
    "err_rate": 0.0,
-   "fdiff": 5.76,
+   "fdiff": 8.0,
    "geo": "overseas",
-   "score": 53.129999999999995
+   "score": 53.69
   }
  ],
  "CCTV5+": [
-  {
-   "url": "http://120.76.248.139/live/bfgd/4200000246.m3u8",
-   "attrs": "#EXTINF:-1 tvg-id=\"CCTV-5+\" tvg-name=\"CCTV-5+\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-5+.png\" group-title=\"📺央视频道\",CCTV-5+",
-   "src": "Guovin/iptv-api - v4",
-   "hint": "ipv4",
-   "w": 1920,
-   "h": 1080,
-   "codec": "h264",
-   "ms": 2973,
-   "err_rate": 0.17,
-   "fdiff": 3.28,
-   "geo": "cn",
-   "score": 644.265
-  },
   {
    "url": "http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226894/1.m3u8?",
    "attrs": "#EXTINF:-1 tvg-name=\"CCTV5\" tvg-logo=\"https://live.fanmingming.cn/tv/CCTV5.png\" group-title=\"央视频道\",CCTV-5+体育赛事",
@@ -700,11 +700,11 @@
    "w": 1280,
    "h": 720,
    "codec": "h264",
-   "ms": 579,
+   "ms": 458,
    "err_rate": 0.0,
-   "fdiff": 7.99,
+   "fdiff": 3.63,
    "geo": "overseas",
-   "score": 57.735000000000014
+   "score": 57.985000000000014
   }
  ],
  "CCTV6": [
@@ -722,45 +722,74 @@
    "score": 60
   },
   {
-   "url": "http://mobilelive-ds.ysp.cctv.cn/ysp/2013693901.m3u8",
-   "attrs": "#EXTINF:-1 tvg-name=\"CCTV6\" tvg-logo=\"https://live.fanmingming.com/tv/CCTV6.png\" group-title=\"央视备用\",CCTV-6 电影",
-   "src": "fanmingming/live - index",
-   "hint": "mixed",
-   "ok": true,
-   "w": 0,
-   "h": 0,
-   "ms": 0,
-   "unverified": true,
-   "geo": "cn",
-   "score": 55
-  },
-  {
-   "url": "http://74.91.26.218:82/live/cctv6hd.m3u8",
+   "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv6hd",
    "attrs": "#EXTINF:-1 tvg-id=\"CCTV-6\" tvg-name=\"CCTV-6\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-6.png\" group-title=\"📺央视频道\",CCTV-6",
    "src": "Guovin/iptv-api - v4",
    "hint": "ipv4",
    "w": 1920,
    "h": 1080,
    "codec": "h264",
-   "ms": 1358,
+   "ms": 724,
    "err_rate": 0.0,
-   "fdiff": 0.38,
+   "fdiff": 1.83,
    "geo": "overseas",
-   "score": 77.82
+   "score": 77.08500000000001
   },
   {
-   "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv6hd",
+   "url": "http://198.204.228.26/live/cctv6hd.m3u8",
    "attrs": "#EXTINF:-1 tvg-id=\"CCTV-6\" tvg-name=\"CCTV-6\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-6.png\" group-title=\"📺央视频道\",CCTV-6",
    "src": "Guovin/iptv-api - v4",
    "hint": "ipv4",
    "w": 1280,
    "h": 720,
    "codec": "h264",
-   "ms": 1432,
+   "ms": 555,
    "err_rate": 0.0,
-   "fdiff": 0.62,
+   "fdiff": 0.83,
    "geo": "overseas",
-   "score": 57.75
+   "score": 58.099999999999994
+  },
+  {
+   "url": "http://69.30.245.50/live/cctv6.m3u8",
+   "attrs": "#EXTINF:-1 tvg-id=\"CCTV-6\" tvg-name=\"CCTV-6\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-6.png\" group-title=\"📺央视频道\",CCTV-6",
+   "src": "Guovin/iptv-api - v4",
+   "hint": "ipv4",
+   "w": 1280,
+   "h": 720,
+   "codec": "h264",
+   "ms": 496,
+   "err_rate": 0.0,
+   "fdiff": 0.83,
+   "geo": "overseas",
+   "score": 57.94499999999999
+  },
+  {
+   "url": "http://74.91.26.218:82/live/cctv6hd.m3u8",
+   "attrs": "#EXTINF:-1 tvg-id=\"CCTV-6\" tvg-name=\"CCTV-6\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-6.png\" group-title=\"📺央视频道\",CCTV-6",
+   "src": "Guovin/iptv-api - v4",
+   "hint": "ipv4",
+   "w": 1280,
+   "h": 720,
+   "codec": "h264",
+   "ms": 592,
+   "err_rate": 0.0,
+   "fdiff": 0.83,
+   "geo": "overseas",
+   "score": 57.78
+  },
+  {
+   "url": "http://198.204.240.250:82/live/cctv6.m3u8",
+   "attrs": "#EXTINF:-1 tvg-id=\"CCTV-6\" tvg-name=\"CCTV-6\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-6.png\" group-title=\"📺央视频道\",CCTV-6",
+   "src": "Guovin/iptv-api - v4",
+   "hint": "ipv4",
+   "w": 1280,
+   "h": 720,
+   "codec": "h264",
+   "ms": 600,
+   "err_rate": 0.0,
+   "fdiff": 0.83,
+   "geo": "overseas",
+   "score": 57.41
   }
  ],
  "CCTV7": [
@@ -785,11 +814,39 @@
    "w": 1920,
    "h": 1080,
    "codec": "h264",
-   "ms": 543,
+   "ms": 575,
    "err_rate": 0.0,
-   "fdiff": 10.5,
+   "fdiff": 3.15,
    "geo": "overseas",
-   "score": 77.92500000000001
+   "score": 77.655
+  },
+  {
+   "url": "http://69.30.245.50/live/cctv7.m3u8",
+   "attrs": "#EXTINF:-1 tvg-id=\"CCTV-7\" tvg-name=\"CCTV-7\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-7.png\" group-title=\"📺央视频道\",CCTV-7",
+   "src": "Guovin/iptv-api - v4",
+   "hint": "ipv4",
+   "w": 1920,
+   "h": 1080,
+   "codec": "h264",
+   "ms": 624,
+   "err_rate": 0.0,
+   "fdiff": 1.45,
+   "geo": "overseas",
+   "score": 77.555
+  },
+  {
+   "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv7hd",
+   "attrs": "#EXTINF:-1 tvg-id=\"CCTV-7\" tvg-name=\"CCTV-7\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-7.png\" group-title=\"📺央视频道\",CCTV-7",
+   "src": "Guovin/iptv-api - v4",
+   "hint": "ipv4",
+   "w": 1920,
+   "h": 1080,
+   "codec": "h264",
+   "ms": 714,
+   "err_rate": 0.0,
+   "fdiff": 3.15,
+   "geo": "overseas",
+   "score": 77.07999999999998
   },
   {
    "url": "http://74.91.26.218:82/live/cctv7hd.m3u8",
@@ -799,25 +856,11 @@
    "w": 1280,
    "h": 720,
    "codec": "h264",
-   "ms": 1397,
+   "ms": 621,
    "err_rate": 0.0,
-   "fdiff": 0.38,
+   "fdiff": 2.8,
    "geo": "overseas",
-   "score": 58.125
-  },
-  {
-   "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv7hd",
-   "attrs": "#EXTINF:-1 tvg-id=\"CCTV-7\" tvg-name=\"CCTV-7\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-7.png\" group-title=\"📺央视频道\",CCTV-7",
-   "src": "Guovin/iptv-api - v4",
-   "hint": "ipv4",
-   "w": 1280,
-   "h": 720,
-   "codec": "h264",
-   "ms": 1631,
-   "err_rate": 0.0,
-   "fdiff": 0.62,
-   "geo": "overseas",
-   "score": 53.079999999999984
+   "score": 57.69
   }
  ],
  "CCTV8": [
@@ -842,11 +885,39 @@
    "w": 1920,
    "h": 1080,
    "codec": "h264",
-   "ms": 564,
+   "ms": 583,
    "err_rate": 0.0,
-   "fdiff": 0.59,
+   "fdiff": 5.81,
    "geo": "overseas",
-   "score": 77.83500000000001
+   "score": 77.465
+  },
+  {
+   "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv8k",
+   "attrs": "#EXTINF:-1 tvg-id=\"CCTV-8\" tvg-name=\"CCTV-8\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-8.png\" group-title=\"📺央视频道\",CCTV-8",
+   "src": "Guovin/iptv-api - v4",
+   "hint": "ipv4",
+   "w": 1920,
+   "h": 1080,
+   "codec": "h264",
+   "ms": 675,
+   "err_rate": 0.0,
+   "fdiff": 1.6,
+   "geo": "overseas",
+   "score": 77.125
+  },
+  {
+   "url": "http://69.30.245.50/live/cctv8.m3u8",
+   "attrs": "#EXTINF:-1 tvg-id=\"CCTV-8\" tvg-name=\"CCTV-8\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-8.png\" group-title=\"📺央视频道\",CCTV-8",
+   "src": "Guovin/iptv-api - v4",
+   "hint": "ipv4",
+   "w": 1280,
+   "h": 720,
+   "codec": "h264",
+   "ms": 482,
+   "err_rate": 0.0,
+   "fdiff": 2.68,
+   "geo": "overseas",
+   "score": 57.889999999999986
   },
   {
    "url": "http://74.91.26.218:82/live/cctv8hd.m3u8",
@@ -856,25 +927,11 @@
    "w": 1280,
    "h": 720,
    "codec": "h264",
-   "ms": 1373,
+   "ms": 488,
    "err_rate": 0.0,
-   "fdiff": 0.62,
+   "fdiff": 2.68,
    "geo": "overseas",
-   "score": 53.30500000000001
-  },
-  {
-   "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv8k",
-   "attrs": "#EXTINF:-1 tvg-id=\"CCTV-8\" tvg-name=\"CCTV-8\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-8.png\" group-title=\"📺央视频道\",CCTV-8",
-   "src": "Guovin/iptv-api - v4",
-   "hint": "ipv4",
-   "w": 1280,
-   "h": 720,
-   "codec": "h264",
-   "ms": 581,
-   "err_rate": 0.0,
-   "fdiff": 0.59,
-   "geo": "overseas",
-   "score": 53.215
+   "score": 57.879999999999995
   }
  ],
  "CCTV9": [
@@ -912,25 +969,39 @@
    "w": 1920,
    "h": 1080,
    "codec": "h264",
-   "ms": 509,
+   "ms": 626,
    "err_rate": 0.0,
-   "fdiff": 0.91,
+   "fdiff": 1.67,
    "geo": "overseas",
-   "score": 77.935
+   "score": 77.54500000000002
   },
   {
-   "url": "http://192.151.150.154/live/cctv9hd.m3u8",
+   "url": "http://198.204.228.26/live/cctv9hd.m3u8",
    "attrs": "#EXTINF:-1 tvg-id=\"CCTV-9\" tvg-name=\"CCTV-9\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-9.png\" group-title=\"📺央视频道\",CCTV-9",
    "src": "Guovin/iptv-api - v4",
    "hint": "ipv4",
-   "w": 1280,
-   "h": 720,
+   "w": 1920,
+   "h": 1080,
    "codec": "h264",
-   "ms": 464,
+   "ms": 604,
    "err_rate": 0.0,
-   "fdiff": 3.93,
+   "fdiff": 2.58,
    "geo": "overseas",
-   "score": 58.045000000000016
+   "score": 77.525
+  },
+  {
+   "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv9hd",
+   "attrs": "#EXTINF:-1 tvg-id=\"CCTV-9\" tvg-name=\"CCTV-9\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-9.png\" group-title=\"📺央视频道\",CCTV-9",
+   "src": "Guovin/iptv-api - v4",
+   "hint": "ipv4",
+   "w": 1920,
+   "h": 1080,
+   "codec": "h264",
+   "ms": 652,
+   "err_rate": 0.0,
+   "fdiff": 1.67,
+   "geo": "overseas",
+   "score": 77.15
   },
   {
    "url": "http://74.91.26.218:82/live/cctv9hd.m3u8",
@@ -940,25 +1011,39 @@
    "w": 1280,
    "h": 720,
    "codec": "h264",
-   "ms": 1376,
+   "ms": 427,
    "err_rate": 0.0,
-   "fdiff": 0.36,
+   "fdiff": 1.9,
    "geo": "overseas",
-   "score": 58.03
+   "score": 58.0
   },
   {
-   "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv9hd",
+   "url": "http://192.151.150.154/live/cctv9hd.m3u8",
    "attrs": "#EXTINF:-1 tvg-id=\"CCTV-9\" tvg-name=\"CCTV-9\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-9.png\" group-title=\"📺央视频道\",CCTV-9",
    "src": "Guovin/iptv-api - v4",
    "hint": "ipv4",
    "w": 1280,
    "h": 720,
    "codec": "h264",
-   "ms": 1404,
+   "ms": 470,
    "err_rate": 0.0,
-   "fdiff": 0.36,
+   "fdiff": 1.9,
    "geo": "overseas",
-   "score": 53.01999999999998
+   "score": 57.66
+  },
+  {
+   "url": "https://v4-702cae17a28d6e4f0c0002bba021d934.livehwc4.com/play.kankanlive.com/live/1698423397390920.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=330d7ac81245ad049567de16522afdf6",
+   "attrs": "#EXTINF:-1 group-title=\"央视台\" tvg-id=\"CCTV-9\" tvg-logo=\"https://live.fanmingming.com/tv/CCTV9.png\",CCTV-9 纪录",
+   "src": "hujingguang/ChinaIPTV",
+   "hint": "mixed",
+   "w": 720,
+   "h": 576,
+   "codec": "h264",
+   "ms": 8495,
+   "err_rate": 0.0,
+   "fdiff": 2.97,
+   "geo": "overseas",
+   "score": 9.295000000000002
   }
  ],
  "CCTV10": [
@@ -989,6 +1074,34 @@
    "score": 60
   },
   {
+   "url": "http://204.12.221.218:8181/3m1080p/cctv10.m3u8",
+   "attrs": "#EXTINF:-1 tvg-id=\"CCTV-10\" tvg-name=\"CCTV-10\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-10.png\" group-title=\"📺央视频道\",CCTV-10",
+   "src": "Guovin/iptv-api - v4",
+   "hint": "ipv4",
+   "w": 1920,
+   "h": 1080,
+   "codec": "h264",
+   "ms": 620,
+   "err_rate": 0.0,
+   "fdiff": 0.46,
+   "geo": "overseas",
+   "score": 77.535
+  },
+  {
+   "url": "http://69.30.245.50/live/cctv10.m3u8",
+   "attrs": "#EXTINF:-1 tvg-id=\"CCTV-10\" tvg-name=\"CCTV-10\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-10.png\" group-title=\"📺央视频道\",CCTV-10",
+   "src": "Guovin/iptv-api - v4",
+   "hint": "ipv4",
+   "w": 1920,
+   "h": 1080,
+   "codec": "h264",
+   "ms": 602,
+   "err_rate": 0.0,
+   "fdiff": 0.46,
+   "geo": "overseas",
+   "score": 77.41
+  },
+  {
    "url": "http://74.91.26.218:82/live/cctv10hd.m3u8",
    "attrs": "#EXTINF:-1 tvg-id=\"CCTV-10\" tvg-name=\"CCTV-10\" tvg-logo=\"https://i.imgur.com/sSSO7UD.png\" group-title=\"📺央视频道\",CCTV-10",
    "src": "Guovin/iptv-api - v4",
@@ -996,11 +1109,11 @@
    "w": 1280,
    "h": 720,
    "codec": "h264",
-   "ms": 1339,
+   "ms": 551,
    "err_rate": 0.0,
-   "fdiff": 0.36,
+   "fdiff": 4.59,
    "geo": "overseas",
-   "score": 58.245000000000005
+   "score": 57.685
   },
   {
    "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv10hd.m3u8?auth=test20251009",
@@ -1010,11 +1123,11 @@
    "w": 1280,
    "h": 720,
    "codec": "h264",
-   "ms": 468,
+   "ms": 460,
    "err_rate": 0.0,
-   "fdiff": 0.54,
+   "fdiff": 0.21,
    "geo": "overseas",
-   "score": 57.94999999999999
+   "score": 57.655
   },
   {
    "url": "https://cdn4.skygo.mn/live/disk1/CCTV-10/HLSv3-FTA/CCTV-10.m3u8",
@@ -1024,11 +1137,11 @@
    "w": 720,
    "h": 576,
    "codec": "h264",
-   "ms": 12990,
+   "ms": 13003,
    "err_rate": 0.0,
-   "fdiff": 4.43,
+   "fdiff": 4.94,
    "geo": "overseas",
-   "score": -25
+   "score": -12.664999999999992
   }
  ],
  "CCTV11": [
@@ -1046,6 +1159,48 @@
    "score": 60
   },
   {
+   "url": "http://204.12.221.218:8181/3m1080p/cctv11.m3u8",
+   "attrs": "#EXTINF:-1 tvg-id=\"CCTV-11\" tvg-name=\"CCTV-11\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-11.png\" group-title=\"📺央视频道\",CCTV-11",
+   "src": "Guovin/iptv-api - v4",
+   "hint": "ipv4",
+   "w": 1920,
+   "h": 1080,
+   "codec": "h264",
+   "ms": 686,
+   "err_rate": 0.0,
+   "fdiff": 2.46,
+   "geo": "overseas",
+   "score": 77.495
+  },
+  {
+   "url": "http://38.75.136.137:98/gslb/dsdqpub/cctv11hd.m3u8?auth=testpub",
+   "attrs": "#EXTINF:-1 tvg-id=\"CCTV-11\" tvg-name=\"CCTV-11\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-11.png\" group-title=\"📺央视频道\",CCTV-11",
+   "src": "Guovin/iptv-api - v4",
+   "hint": "ipv4",
+   "w": 1920,
+   "h": 1080,
+   "codec": "h264",
+   "ms": 683,
+   "err_rate": 0.0,
+   "fdiff": 2.46,
+   "geo": "overseas",
+   "score": 77.38999999999999
+  },
+  {
+   "url": "http://198.204.228.26/live/cctv11hd.m3u8",
+   "attrs": "#EXTINF:-1 tvg-id=\"CCTV-11\" tvg-name=\"CCTV-11\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-11.png\" group-title=\"📺央视频道\",CCTV-11",
+   "src": "Guovin/iptv-api - v4",
+   "hint": "ipv4",
+   "w": 1920,
+   "h": 1080,
+   "codec": "h264",
+   "ms": 611,
+   "err_rate": 0.0,
+   "fdiff": 2.46,
+   "geo": "overseas",
+   "score": 77.38
+  },
+  {
    "url": "http://74.91.26.218:82/live/cctv11hd.m3u8",
    "attrs": "#EXTINF:-1 tvg-id=\"CCTV-11\" tvg-name=\"CCTV-11\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-11.png\" group-title=\"📺央视频道\",CCTV-11",
    "src": "Guovin/iptv-api - v4",
@@ -1053,11 +1208,11 @@
    "w": 1280,
    "h": 720,
    "codec": "h264",
-   "ms": 1373,
+   "ms": 483,
    "err_rate": 0.0,
-   "fdiff": 0.29,
+   "fdiff": 3.39,
    "geo": "overseas",
-   "score": 57.99000000000001
+   "score": 57.745000000000005
   },
   {
    "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv11hd.m3u8?auth=test20251009",
@@ -1067,28 +1222,28 @@
    "w": 1280,
    "h": 720,
    "codec": "h264",
-   "ms": 552,
+   "ms": 468,
    "err_rate": 0.0,
-   "fdiff": 3.06,
+   "fdiff": 3.39,
    "geo": "overseas",
-   "score": 57.86500000000001
-  },
-  {
-   "url": "http://38.75.136.137:98/gslb/dsdqpub/cctv11hd.m3u8?auth=testpub",
-   "attrs": "#EXTINF:-1 tvg-id=\"CCTV-11\" tvg-name=\"CCTV-11\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-11.png\" group-title=\"📺央视频道\",CCTV-11",
-   "src": "Guovin/iptv-api - v4",
-   "hint": "ipv4",
-   "w": 1280,
-   "h": 720,
-   "codec": "h264",
-   "ms": 1391,
-   "err_rate": 0.0,
-   "fdiff": 0.29,
-   "geo": "overseas",
-   "score": 53.01999999999998
+   "score": 57.370000000000005
   }
  ],
  "CCTV12": [
+  {
+   "url": "http://124.165.251.82:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "attrs": "#EXTINF:-1 group-title=\"央视频道\",CCTV12",
+   "src": "wwb521/live - tv",
+   "hint": "mixed",
+   "w": 1920,
+   "h": 1080,
+   "codec": "h264",
+   "ms": 8807,
+   "err_rate": 0.0,
+   "fdiff": 0.73,
+   "geo": "cn",
+   "score": 634.925
+  },
   {
    "url": "http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226942/1.m3u8?",
    "attrs": "#EXTINF:-1 tvg-name=\"CCTV12\" tvg-logo=\"https://live.fanmingming.cn/tv/CCTV12.png\" group-title=\"央视频道\",CCTV-12社会与法",
@@ -1116,18 +1271,18 @@
    "score": 60
   },
   {
-   "url": "http://107.150.60.122/live/cctv12hd.m3u8",
+   "url": "http://38.75.136.137:98/gslb/dsdqpub/cctv12hd.m3u8?auth=testpub",
    "attrs": "#EXTINF:-1 tvg-id=\"CCTV-12\" tvg-name=\"CCTV-12\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-12.png\" group-title=\"📺央视频道\",CCTV-12",
    "src": "Guovin/iptv-api - v4",
    "hint": "ipv4",
    "w": 1920,
    "h": 1080,
    "codec": "h264",
-   "ms": 881,
+   "ms": 595,
    "err_rate": 0.0,
-   "fdiff": 0.46,
+   "fdiff": 1.36,
    "geo": "overseas",
-   "score": 77.44
+   "score": 77.555
   },
   {
    "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv12hd.m3u8?auth=test20251009",
@@ -1137,25 +1292,25 @@
    "w": 1280,
    "h": 720,
    "codec": "h264",
-   "ms": 1436,
+   "ms": 460,
    "err_rate": 0.0,
-   "fdiff": 0.36,
+   "fdiff": 3.49,
    "geo": "overseas",
-   "score": 58.11500000000001
+   "score": 57.94999999999999
   },
   {
-   "url": "http://38.75.136.137:98/gslb/dsdqpub/cctv12hd.m3u8?auth=testpub",
+   "url": "http://107.150.60.122/live/cctv12hd.m3u8",
    "attrs": "#EXTINF:-1 tvg-id=\"CCTV-12\" tvg-name=\"CCTV-12\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-12.png\" group-title=\"📺央视频道\",CCTV-12",
    "src": "Guovin/iptv-api - v4",
    "hint": "ipv4",
    "w": 1280,
    "h": 720,
    "codec": "h264",
-   "ms": 1436,
+   "ms": 501,
    "err_rate": 0.0,
-   "fdiff": 0.29,
+   "fdiff": 3.49,
    "geo": "overseas",
-   "score": 53.24000000000001
+   "score": 57.88499999999999
   },
   {
    "url": "http://74.91.26.218:82/live/cctv12hd.m3u8",
@@ -1165,11 +1320,11 @@
    "w": 1280,
    "h": 720,
    "codec": "h264",
-   "ms": 1368,
+   "ms": 1289,
    "err_rate": 0.0,
-   "fdiff": 0.29,
+   "fdiff": 0.2,
    "geo": "overseas",
-   "score": 52.465
+   "score": 57.849999999999994
   }
  ],
  "CCTV14": [
@@ -1187,6 +1342,34 @@
    "score": 60
   },
   {
+   "url": "http://74.91.26.218:82/live/cctv14hd.m3u8",
+   "attrs": "#EXTINF:-1 tvg-id=\"CCTV-14\" tvg-name=\"CCTV-14\" tvg-logo=\"https://i.imgur.com/c5SXW7i.png\" group-title=\"📺央视频道\",CCTV-14",
+   "src": "Guovin/iptv-api - v4",
+   "hint": "ipv4",
+   "w": 1920,
+   "h": 1080,
+   "codec": "h264",
+   "ms": 597,
+   "err_rate": 0.0,
+   "fdiff": 3.18,
+   "geo": "overseas",
+   "score": 77.61000000000001
+  },
+  {
+   "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv14hd",
+   "attrs": "#EXTINF:-1 tvg-id=\"CCTV-14\" tvg-name=\"CCTV-14\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-14.png\" group-title=\"📺央视频道\",CCTV-14",
+   "src": "Guovin/iptv-api - v4",
+   "hint": "ipv4",
+   "w": 1920,
+   "h": 1080,
+   "codec": "h264",
+   "ms": 676,
+   "err_rate": 0.0,
+   "fdiff": 3.18,
+   "geo": "overseas",
+   "score": 77.285
+  },
+  {
    "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv14hd.m3u8?auth=test20251009",
    "attrs": "#EXTINF:-1 tvg-id=\"CCTV-14\" tvg-name=\"CCTV-14\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-14.png\" group-title=\"📺央视频道\",CCTV-14",
    "src": "Guovin/iptv-api - v4",
@@ -1194,56 +1377,42 @@
    "w": 1280,
    "h": 720,
    "codec": "h264",
-   "ms": 1507,
+   "ms": 534,
    "err_rate": 0.0,
-   "fdiff": 6.75,
+   "fdiff": 0.42,
    "geo": "overseas",
-   "score": 58.065
+   "score": 57.870000000000005
   },
   {
-   "url": "http://74.91.26.218:82/live/cctv14hd.m3u8",
-   "attrs": "#EXTINF:-1 tvg-id=\"CCTV-14\" tvg-name=\"CCTV-14\" tvg-logo=\"https://i.imgur.com/c5SXW7i.png\" group-title=\"📺央视频道\",CCTV-14",
-   "src": "Guovin/iptv-api - v4",
-   "hint": "ipv4",
-   "w": 1280,
-   "h": 720,
-   "codec": "h264",
-   "ms": 1370,
-   "err_rate": 0.0,
-   "fdiff": 0.29,
-   "geo": "overseas",
-   "score": 53.400000000000006
-  },
-  {
-   "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv14hd",
+   "url": "http://204.12.221.218:8181/3m1080p/cctv14.m3u8",
    "attrs": "#EXTINF:-1 tvg-id=\"CCTV-14\" tvg-name=\"CCTV-14\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-14.png\" group-title=\"📺央视频道\",CCTV-14",
    "src": "Guovin/iptv-api - v4",
    "hint": "ipv4",
    "w": 1280,
    "h": 720,
    "codec": "h264",
-   "ms": 1444,
+   "ms": 602,
    "err_rate": 0.0,
-   "fdiff": 0.29,
+   "fdiff": 0.42,
    "geo": "overseas",
-   "score": 53.095
+   "score": 57.86500000000001
+  },
+  {
+   "url": "http://198.204.228.26/live/cctv14hd.m3u8",
+   "attrs": "#EXTINF:-1 tvg-id=\"CCTV-14\" tvg-name=\"CCTV-14\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-14.png\" group-title=\"📺央视频道\",CCTV-14",
+   "src": "Guovin/iptv-api - v4",
+   "hint": "ipv4",
+   "w": 1280,
+   "h": 720,
+   "codec": "h264",
+   "ms": 573,
+   "err_rate": 0.0,
+   "fdiff": 0.42,
+   "geo": "overseas",
+   "score": 57.754999999999995
   }
  ],
  "CCTV15": [
-  {
-   "url": "http://120.76.248.139/live/bfgd/4200000133.m3u8",
-   "attrs": "#EXTINF:-1 group-title=\"央视频道\",CCTV15",
-   "src": "wwb521/live - tv",
-   "hint": "mixed",
-   "w": 1920,
-   "h": 1080,
-   "codec": "h264",
-   "ms": 3110,
-   "err_rate": 0.0,
-   "fdiff": 1.59,
-   "geo": "cn",
-   "score": 635.91
-  },
   {
    "url": "http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226333/1.m3u8?",
    "attrs": "#EXTINF:-1 tvg-name=\"CCTV15\" tvg-logo=\"https://live.fanmingming.cn/tv/CCTV15.png\" group-title=\"央视频道\",CCTV-15音乐",
@@ -1284,6 +1453,34 @@
    "score": 60
   },
   {
+   "url": "http://74.91.26.218:82/live/cctv15hd.m3u8",
+   "attrs": "#EXTINF:-1 tvg-id=\"CCTV-15\" tvg-name=\"CCTV-15\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-15.png\" group-title=\"📺央视频道\",CCTV-15",
+   "src": "Guovin/iptv-api - v4",
+   "hint": "ipv4",
+   "w": 1920,
+   "h": 1080,
+   "codec": "h264",
+   "ms": 755,
+   "err_rate": 0.0,
+   "fdiff": 0.3,
+   "geo": "overseas",
+   "score": 77.69999999999999
+  },
+  {
+   "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv15hd",
+   "attrs": "#EXTINF:-1 tvg-id=\"CCTV-15\" tvg-name=\"CCTV-15\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-15.png\" group-title=\"📺央视频道\",CCTV-15",
+   "src": "Guovin/iptv-api - v4",
+   "hint": "ipv4",
+   "w": 1920,
+   "h": 1080,
+   "codec": "h264",
+   "ms": 834,
+   "err_rate": 0.0,
+   "fdiff": 0.3,
+   "geo": "overseas",
+   "score": 77.245
+  },
+  {
    "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv15hd.m3u8?auth=test20251009",
    "attrs": "#EXTINF:-1 tvg-id=\"CCTV-15\" tvg-name=\"CCTV-15\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-15.png\" group-title=\"📺央视频道\",CCTV-15",
    "src": "Guovin/iptv-api - v4",
@@ -1291,39 +1488,123 @@
    "w": 1280,
    "h": 720,
    "codec": "h264",
-   "ms": 563,
+   "ms": 608,
    "err_rate": 0.0,
-   "fdiff": 1.36,
+   "fdiff": 2.18,
    "geo": "overseas",
-   "score": 57.735000000000014
+   "score": 57.875
   },
   {
-   "url": "http://74.91.26.218:82/live/cctv15hd.m3u8",
+   "url": "http://204.12.221.218:8181/3m1080p/cctv15.m3u8",
    "attrs": "#EXTINF:-1 tvg-id=\"CCTV-15\" tvg-name=\"CCTV-15\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-15.png\" group-title=\"📺央视频道\",CCTV-15",
    "src": "Guovin/iptv-api - v4",
    "hint": "ipv4",
    "w": 1280,
    "h": 720,
    "codec": "h264",
-   "ms": 1375,
+   "ms": 523,
    "err_rate": 0.0,
-   "fdiff": 6.75,
+   "fdiff": 2.18,
    "geo": "overseas",
-   "score": 53.55500000000001
+   "score": 57.775000000000006
   },
   {
-   "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv15hd",
+   "url": "http://198.204.228.26/live/cctv15hd.m3u8",
    "attrs": "#EXTINF:-1 tvg-id=\"CCTV-15\" tvg-name=\"CCTV-15\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-15.png\" group-title=\"📺央视频道\",CCTV-15",
    "src": "Guovin/iptv-api - v4",
    "hint": "ipv4",
    "w": 1280,
    "h": 720,
    "codec": "h264",
-   "ms": 1417,
+   "ms": 688,
    "err_rate": 0.0,
-   "fdiff": 0.29,
+   "fdiff": 2.18,
    "geo": "overseas",
-   "score": 53.065
+   "score": 57.72999999999999
+  }
+ ],
+ "CCTV17": [
+  {
+   "url": "http://120.76.248.139/live/bfgd/4200000204.m3u8",
+   "attrs": "#EXTINF:-1 group-title=\"央视频道\",CCTV17",
+   "src": "wwb521/live - tv",
+   "hint": "mixed",
+   "w": 1920,
+   "h": 1080,
+   "codec": "h264",
+   "ms": 2987,
+   "err_rate": 0.0,
+   "fdiff": 1.73,
+   "geo": "cn",
+   "score": 647.345
+  },
+  {
+   "url": "http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226318/1.m3u8?",
+   "attrs": "#EXTINF:-1 tvg-name=\"CCTV17\" tvg-logo=\"https://live.fanmingming.cn/tv/CCTV17.png\" group-title=\"央视频道\",CCTV-17农业农村",
+   "src": "fanmingming/live - ipv6",
+   "hint": "ipv6",
+   "ok": true,
+   "w": 0,
+   "h": 0,
+   "ms": 0,
+   "unverified": true,
+   "geo": "cn",
+   "score": 60
+  },
+  {
+   "url": "http://[2409:8087:1a01:df::4077]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225765/index.m3u8",
+   "attrs": "#EXTINF:-1 tvg-id=\"CCTV-17\" tvg-name=\"CCTV-17\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-17.png\" group-title=\"📺央视频道\",CCTV-17",
+   "src": "Guovin/iptv-api - v6",
+   "hint": "ipv6",
+   "ok": true,
+   "w": 0,
+   "h": 0,
+   "ms": 0,
+   "unverified": true,
+   "geo": "cn",
+   "score": 60
+  },
+  {
+   "url": "http://74.91.26.218:82/live/cctv17hd.m3u8",
+   "attrs": "#EXTINF:-1 tvg-id=\"CCTV-17\" tvg-name=\"CCTV-17\" tvg-logo=\"https://i.imgur.com/jSQURxS.png\" group-title=\"📺央视频道\",CCTV-17",
+   "src": "Guovin/iptv-api - v4",
+   "hint": "ipv4",
+   "w": 1920,
+   "h": 1080,
+   "codec": "h264",
+   "ms": 733,
+   "err_rate": 0.0,
+   "fdiff": 1.83,
+   "geo": "overseas",
+   "score": 77.65
+  },
+  {
+   "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv17hd",
+   "attrs": "#EXTINF:-1 tvg-id=\"CCTV-17\" tvg-name=\"CCTV-17\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-17.png\" group-title=\"📺央视频道\",CCTV-17",
+   "src": "Guovin/iptv-api - v4",
+   "hint": "ipv4",
+   "w": 1920,
+   "h": 1080,
+   "codec": "h264",
+   "ms": 749,
+   "err_rate": 0.0,
+   "fdiff": 1.83,
+   "geo": "overseas",
+   "score": 77.255
+  },
+  {
+   "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv17hd.m3u8?auth=test20251009",
+   "attrs": "#EXTINF:-1 tvg-id=\"CCTV-17\" tvg-name=\"CCTV-17\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-17.png\" group-title=\"📺央视频道\",CCTV-17",
+   "src": "Guovin/iptv-api - v4",
+   "hint": "ipv4",
+   "w": 1280,
+   "h": 720,
+   "codec": "h264",
+   "ms": 602,
+   "err_rate": 0.0,
+   "fdiff": 7.6,
+   "geo": "overseas",
+   "score": 57.745000000000005
   }
  ],
  "CCTV16": [
@@ -1354,133 +1635,33 @@
    "score": 60
   },
   {
-   "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv16hd.m3u8?auth=test20251009",
-   "attrs": "#EXTINF:-1 tvg-id=\"CCTV-16\" tvg-name=\"CCTV-16\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-16.png\" group-title=\"📺央视频道\",CCTV-16",
-   "src": "Guovin/iptv-api - v4",
-   "hint": "ipv4",
-   "w": 1280,
-   "h": 720,
-   "codec": "h264",
-   "ms": 527,
-   "err_rate": 0.0,
-   "fdiff": 13.63,
-   "geo": "overseas",
-   "score": 58.08500000000001
-  },
-  {
-   "url": "http://38.75.136.137:98/gslb/dsdqpub/cctv16hd.m3u8?auth=testpub",
-   "attrs": "#EXTINF:-1 tvg-id=\"CCTV-16\" tvg-name=\"CCTV-16\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-16.png\" group-title=\"📺央视频道\",CCTV-16",
-   "src": "Guovin/iptv-api - v4",
-   "hint": "ipv4",
-   "w": 1280,
-   "h": 720,
-   "codec": "h264",
-   "ms": 1457,
-   "err_rate": 0.0,
-   "fdiff": 0.29,
-   "geo": "overseas",
-   "score": 53.215
-  }
- ],
- "CCTV17": [
-  {
-   "url": "http://120.76.248.139/live/bfgd/4200000204.m3u8",
-   "attrs": "#EXTINF:-1 group-title=\"央视频道\",CCTV17",
-   "src": "wwb521/live - tv",
+   "url": "http://gslbserv.itv.cmvideo.cn/1000000006000233002/1.m3u8?channel-id=ystenlive&Contentid=1000000006000233002&livemode=1&stbId=3",
+   "attrs": "#EXTINF:-1 tvg-name=\"CCTV16\" tvg-logo=\"https://live.fanmingming.com/tv/CCTV16.png\" group-title=\"央视\",CCTV 16",
+   "src": "fanmingming/live - itv",
    "hint": "mixed",
-   "w": 1920,
-   "h": 1080,
-   "codec": "h264",
-   "ms": 2902,
-   "err_rate": 0.0,
-   "fdiff": 0.8,
-   "geo": "cn",
-   "score": 646.3299999999999
-  },
-  {
-   "url": "http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226318/1.m3u8?",
-   "attrs": "#EXTINF:-1 tvg-name=\"CCTV17\" tvg-logo=\"https://live.fanmingming.cn/tv/CCTV17.png\" group-title=\"央视频道\",CCTV-17农业农村",
-   "src": "fanmingming/live - ipv6",
-   "hint": "ipv6",
    "ok": true,
    "w": 0,
    "h": 0,
    "ms": 0,
    "unverified": true,
    "geo": "cn",
-   "score": 60
+   "score": 55
   },
   {
-   "url": "http://[2409:8087:1a01:df::4077]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225765/index.m3u8",
-   "attrs": "#EXTINF:-1 tvg-id=\"CCTV-17\" tvg-name=\"CCTV-17\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-17.png\" group-title=\"📺央视频道\",CCTV-17",
-   "src": "Guovin/iptv-api - v6",
-   "hint": "ipv6",
+   "url": "http://gslbserv.itv.cmvideo.cn/5000000008000023254/1.m3u8?channel-id=bestzb&Contentid=5000000008000023254&livemode=1&stbId=3",
+   "attrs": "#EXTINF:-1 tvg-name=\"CCTV16\" tvg-logo=\"https://live.fanmingming.com/tv/CCTV16.png\" group-title=\"央视\",CCTV 16 4K HEVC",
+   "src": "fanmingming/live - itv",
+   "hint": "mixed",
    "ok": true,
    "w": 0,
    "h": 0,
    "ms": 0,
    "unverified": true,
    "geo": "cn",
-   "score": 60
-  },
-  {
-   "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv17hd.m3u8?auth=test20251009",
-   "attrs": "#EXTINF:-1 tvg-id=\"CCTV-17\" tvg-name=\"CCTV-17\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-17.png\" group-title=\"📺央视频道\",CCTV-17",
-   "src": "Guovin/iptv-api - v4",
-   "hint": "ipv4",
-   "w": 1280,
-   "h": 720,
-   "codec": "h264",
-   "ms": 494,
-   "err_rate": 0.0,
-   "fdiff": 3.25,
-   "geo": "overseas",
-   "score": 57.82499999999999
-  },
-  {
-   "url": "http://74.91.26.218:82/live/cctv17hd.m3u8",
-   "attrs": "#EXTINF:-1 tvg-id=\"CCTV-17\" tvg-name=\"CCTV-17\" tvg-logo=\"https://i.imgur.com/jSQURxS.png\" group-title=\"📺央视频道\",CCTV-17",
-   "src": "Guovin/iptv-api - v4",
-   "hint": "ipv4",
-   "w": 1280,
-   "h": 720,
-   "codec": "h264",
-   "ms": 1417,
-   "err_rate": 0.0,
-   "fdiff": 0.29,
-   "geo": "overseas",
-   "score": 53.25
-  },
-  {
-   "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv17hd",
-   "attrs": "#EXTINF:-1 tvg-id=\"CCTV-17\" tvg-name=\"CCTV-17\" tvg-logo=\"https://www.xn--rgv465a.top/tvlogo/CCTV-17.png\" group-title=\"📺央视频道\",CCTV-17",
-   "src": "Guovin/iptv-api - v4",
-   "hint": "ipv4",
-   "w": 1280,
-   "h": 720,
-   "codec": "h264",
-   "ms": 1461,
-   "err_rate": 0.0,
-   "fdiff": 0.29,
-   "geo": "overseas",
-   "score": 53.06999999999999
+   "score": 55
   }
  ],
  "CCTV4K": [
-  {
-   "url": "https://live-play-hls.cctvnews.cctv.com/CCTVChannel/channel_cctv4k_mbd.m3u8?auth_key=1794834000-1-b59134a2ead43d7f783f943c8f535e7bb80c5169575b2e8efcd5b3ddea21b41c-0d879f83278d6555c1a8495d8e49edd7&yid=b59134a2ead43d7f783f943c8f535e7bb80c5169575b2e8efcd5b3ddea21b41c",
-   "attrs": "#EXTINF:-1 group-title=\"央视台\" tvg-id=\"CCTV-4k\" tvg-logo=\"https://live.fanmingming.com/tv/CCTV4.png\",CCTV-4K 高清",
-   "src": "hujingguang/ChinaIPTV",
-   "hint": "mixed",
-   "w": 1920,
-   "h": 1080,
-   "codec": "h264",
-   "ms": 2455,
-   "err_rate": 0.0,
-   "fdiff": 0.64,
-   "geo": "cn",
-   "score": 649.005
-  },
   {
    "url": "http://ott.js.chinamobile.com/TVOD/3/224/3221228242/index.m3u8",
    "attrs": "#EXTINF:-1 group-title=\"限江苏地区H264\",CCTV 4K",
